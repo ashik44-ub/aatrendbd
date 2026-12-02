@@ -75,7 +75,6 @@ export default function HeroSlider({ slides }: { slides: HeroSlide[] }) {
                     Explore Collection
                   </Link>
                 </div>
-                <p className="mt-6 text-sm text-zinc-500">⭐⭐⭐⭐⭐ Loved by 50,000+ customers Bangladesh</p>
               </div>
               <div className="relative">
                 <Link href={s.buttonLink || "/shop"} className="block overflow-hidden rounded-2xl shadow-xl">
