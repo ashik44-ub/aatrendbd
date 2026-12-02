@@ -38,7 +38,7 @@ export const DEFAULT_HEADINGS = {
 
 export const DEFAULT_FOOTER = {
   aboutText:
-    "Shop the latest trending products curated for modern lifestyles. Loved by 50,000+ customers worldwide.",
+    "Shop the latest trending products curated for modern lifestyles. Loved by 50,000+ customers Bangladesh.",
   copyrightText: "",
   columns: [
     {

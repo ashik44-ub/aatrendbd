@@ -196,7 +196,7 @@ async function main() {
     const ft = doc.footer ?? {};
     if (!ft.aboutText) {
       fill.footer = {
-        aboutText: "Shop the latest trending products curated for modern lifestyles. Loved by 50,000+ customers worldwide.",
+        aboutText: "Shop the latest trending products curated for modern lifestyles. Loved by 50,000+ customers Bangladesh.",
         copyrightText: ft.copyrightText || "",
       };
     }
